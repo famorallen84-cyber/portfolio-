@@ -1,0 +1,254 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allen Famor Portfolio</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:#fff;
+    display:flex;
+    min-height:100vh;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:28%;
+    background:#000;
+    padding:40px 25px;
+    text-align:center;
+    border-right:1px solid #333;
+}
+
+.sidebar img{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:2px solid #fff;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+.sidebar h2{
+    font-size:22px;
+    margin-bottom:5px;
+    letter-spacing:1px;
+}
+
+.sidebar p{
+    font-size:13px;
+    color:#bbb;
+}
+
+.section{
+    margin-top:30px;
+    text-align:left;
+}
+
+.section h3{
+    font-size:14px;
+    text-transform:uppercase;
+    border-bottom:1px solid #444;
+    padding-bottom:5px;
+    margin-bottom:10px;
+    letter-spacing:1px;
+}
+
+.section p{
+    font-size:13px;
+    color:#ccc;
+    margin:5px 0;
+}
+
+/* MAIN */
+.main{
+    width:72%;
+    padding:40px;
+}
+
+.header{
+    margin-bottom:25px;
+}
+
+.header h1{
+    font-size:38px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.header p{
+    color:#aaa;
+    margin-top:5px;
+}
+
+/* BOX */
+.box{
+    background:#111;
+    border:1px solid #333;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.box:hover{
+    transform:translateY(-3px);
+    border-color:#fff;
+}
+
+.box h2{
+    font-size:18px;
+    margin-bottom:10px;
+    border-bottom:1px solid #333;
+    padding-bottom:5px;
+}
+
+.box p{
+    font-size:14px;
+    color:#ccc;
+    line-height:1.6;
+}
+
+/* SKILLS */
+.skills span{
+    display:inline-block;
+    padding:6px 10px;
+    margin:5px;
+    border:1px solid #fff;
+    border-radius:20px;
+    font-size:12px;
+    color:#fff;
+}
+
+/* CERTIFICATES */
+.certificates{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.certificates img{
+    width:120px;
+    border-radius:6px;
+    filter:grayscale(100%);
+    transition:0.3s;
+    border:1px solid #333;
+}
+
+.certificates img:hover{
+    filter:grayscale(0%);
+    transform:scale(1.05);
+    border-color:#fff;
+}
+
+footer{
+    text-align:center;
+    margin-top:20px;
+    color:#666;
+    font-size:12px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    body{
+        flex-direction:column;
+    }
+    .sidebar, .main{
+        width:100%;
+    }
+    .main{
+        padding:20px;
+    }
+}
+
+</style></head><body><div class="sidebar">
+    <img src="profile.jpg" alt="Profile">
+    <h2>Allen Famor</h2>
+    <p>IT Student</p><div class="section">
+    <h3>Contact</h3>
+    <p>📞 09305279580</p>
+    <p>📧 famorallen84@gmail.com</p>
+    <p>📍 Tabogon, Cebu</p>
+</div>
+
+<div class="section">
+    <h3>Skills</h3>
+    <p>Web Design</p>
+    <p>Editing</p>
+    <p>Layouting</p>
+    <p>Marketing</p>
+    <p>Communication</p>
+</div>
+
+<div class="section">
+    <h3>Languages</h3>
+    <p>Bisaya</p>
+    <p>Tagalog</p>
+    <p>English</p>
+</div>
+
+</div><div class="main"><div class="header">
+    <h1>PORTFOLIO</h1>
+    <p></p>
+</div>
+
+<div class="box">
+    <h2>Profile</h2>
+    <p>
+        Motivated IT student seeking opportunities to apply technical skills in web development, design,
+        and system development. Hardworking, adaptable, and eager to learn.
+    </p>
+</div>
+
+<div class="box">
+    <h2>Experience</h2>
+    <p>• Encoder - Work Immersion (2021)</p>
+    <p>• Website Development - CTU Tabogon (2024)</p>
+    <p>• T-shirt Layout Design Volunteer (2023)</p>
+    <p>• Photo & Video Editing Volunteer (2021-Present)</p>
+</div>
+
+<div class="box">
+    <h2>Education</h2>
+    <p><strong>BS Information Technology</strong></p>
+    <p>Cebu Technological University - Tabogon</p>
+    <p>2022 - Present</p>
+</div>
+
+<div class="box">
+    <h2>Projects</h2>
+    <p>Student Management System (PHP, MySQL)</p>
+    <p>Personal Portfolio Website (HTML, CSS)</p>
+</div>
+
+<div class="box">
+    <h2>Certificates</h2>
+    <div class="certificates">
+        <img src="cert1.jpg" alt="cert">
+        <img src="cert2.jpg" alt="cert">
+        <img src="cert3.jpg" alt="cert">
+    </div>
+</div>
+
+<div class="box">
+    <h2>Why Hire Me</h2>
+    <p>
+        I am disciplined, fast learner, and passionate about technology. I can work under pressure and
+        always willing to improve my skills for better performance.
+    </p>
+</div>
+
+<footer>
+    © 2026 Allen Famor | All Rights Reserved
+</footer>
+
+</div></body>
+  </html>
